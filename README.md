@@ -16,4 +16,4 @@ HTML, CSS and vanilla JavaScript (Canvas API). No frameworks.
 Open `index.html` in any browser.
 
 ## Author
-Aashutosh Adhiakri
+Aashutosh Adhikari
