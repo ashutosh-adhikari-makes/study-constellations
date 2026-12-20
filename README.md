@@ -7,6 +7,7 @@ A web app that turns your study sessions into a personal night sky. Each session
 - Stars are placed on an HTML canvas and twinkle gently
 - Hover over a star to see its details
 - Stats: total hours, stars, constellations and day streak
+- Scroll-driven solar system background: planets orbit, the system tilts and rotates as you scroll
 - Data is saved in your browser with localStorage
 
 ## Built with

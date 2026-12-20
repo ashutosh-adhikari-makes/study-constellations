@@ -1,13 +1,13 @@
 :root{--ink:#0d1030;--deep:#161a4a;--cream:#f3ecd8;--gold:#ffd27a;--mist:#9aa3d6;--line:#2b3070}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at top,var(--deep),var(--ink) 70%) fixed;color:var(--cream);font:16px/1.6 'Instrument Sans',system-ui,sans-serif}
+body{margin:0;background:#02030a;color:var(--cream);font:16px/1.6 'Instrument Sans',system-ui,sans-serif}
 header,main,footer{max-width:900px;margin:0 auto;padding:0 20px}
 header{padding-top:40px}
 h1{font:italic 400 clamp(2.2rem,6vw,3.6rem)/1.1 'Fraunces',serif;margin:0 0 8px;letter-spacing:-.01em}
 h2{font:600 1.3rem 'Fraunces',serif;margin:0 0 14px}
 header p{color:var(--mist);max-width:55ch;margin:0}
-.sky-wrap{position:relative;margin:28px 0 16px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#090b24}
-canvas{display:block;width:100%;height:440px}
+.sky-wrap{position:relative;margin:28px 0 16px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:rgba(9,11,36,.6)}
+#sky{display:block;width:100%;height:440px}
 #tip{position:absolute;pointer-events:none;background:var(--cream);color:var(--ink);padding:6px 10px;border-radius:4px;font-size:.85rem;max-width:220px;transform:translate(-50%,-120%)}
 #empty{position:absolute;inset:0;display:grid;place-items:center;margin:0;color:var(--mist);text-align:center;padding:20px;pointer-events:none}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}
@@ -32,4 +32,8 @@ li small{color:var(--mist)}
 li button{padding:4px 10px;font-size:.85rem}
 .actions{display:flex;gap:10px;flex-wrap:wrap}
 footer{padding-bottom:40px;color:var(--mist);font-size:.85rem}
-@media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}form{grid-template-columns:1fr}canvas{height:340px}}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}form{grid-template-columns:1fr}#sky{height:340px}}
+#space{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+header,.stats,footer{text-shadow:0 1px 10px #000}
+.panel{background:rgba(4,6,20,.62);backdrop-filter:blur(6px);padding:20px;border:1px solid rgba(43,48,112,.6);border-radius:6px}
+main{padding-bottom:35vh}
