@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Constellations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Study Constellations</h1>
+  <p>Every study session becomes a star. Keep studying a subject and its stars join into a constellation.</p>
+</header>
+
+<main>
+  <section class="sky-wrap" aria-label="Your night sky">
+    <canvas id="sky" role="img" aria-label="Constellation map of your study sessions"></canvas>
+    <div id="tip" hidden></div>
+    <p id="empty">Your sky is empty. Log a session to light your first star.</p>
+  </section>
+
+  <section class="stats" aria-label="Summary">
+    <div><b id="s-hours">0</b><span>hours studied</span></div>
+    <div><b id="s-stars">0</b><span>stars</span></div>
+    <div><b id="s-const">0</b><span>constellations</span></div>
+    <div><b id="s-streak">0</b><span>day streak</span></div>
+  </section>
+
+  <section class="panel">
+    <h2>Light a star</h2>
+    <form id="form">
+      <label>Subject
+        <input id="subject" list="subjects" maxlength="24" placeholder="e.g. C Programming" required>
+        <datalist id="subjects"></datalist>
+      </label>
+      <label>Minutes
+        <input id="minutes" type="number" min="5" max="600" step="5" value="30" required>
+      </label>
+      <label>What did you learn? (optional)
+        <input id="note" maxlength="80" placeholder="e.g. pointers finally clicked">
+      </label>
+      <button type="submit">Add star</button>
+    </form>
+  </section>
+
+  <section class="panel">
+    <h2>Recent sessions</h2>
+    <ul id="list"></ul>
+    <div class="actions">
+      <button id="sample" class="ghost" type="button">Add sample stars</button>
+      <button id="clear" class="ghost" type="button">Clear sky</button>
+    </div>
+  </section>
+</main>
+
+<footer>Made by Aashutosh Adhiakri · Web Application Development</footer>
+<script src="script.js"></script>
+</body>
+</html>
